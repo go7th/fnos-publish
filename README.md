@@ -1,5 +1,7 @@
 # fnos-publish · 飞牛 App 发布助手
 
+**简体中文** · [English](./README.en.md) · [日本語](./README.ja.md)
+
 一个 [Claude Code](https://claude.com/claude-code) **Skill**：把任意飞牛（fnOS）项目一键打成可安装的 `.fpk` 应用包并把镜像推到 Docker Hub，同时支持**国内 fnOS** 与**海外 Fygo OS** 双平台，内置国内推送被墙时的自动绕行方案。
 
 ## 能做什么
